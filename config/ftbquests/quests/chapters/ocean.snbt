@@ -1,0 +1,473 @@
+{
+	autofocus_id: "0181ECF827744099"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ocean"
+	group: "5E7A1C0000000001"
+	icon: {
+		components: {
+			"ftbquests:icon": "ftboceanmobs:drowning_shadows"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "09728FD7DC5394DD"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "0181ECF827744099"
+			rewards: [
+				{
+					id: "0EC3F203F786C887"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 4
+					id: "12ADB7CF5C40240F"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+				{
+					id: "6CEEFA751460388D"
+					item: {
+						count: 1
+						id: "minecraft:oak_sapling"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0152BEBF0028D90F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0181ECF827744099"]
+			id: "0837E40D2EC23F0B"
+			rewards: [
+				{
+					id: "022FBE53AB4A9413"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 4
+					id: "6BA9E4AE0C1028AA"
+					item: {
+						count: 1
+						id: "minecraft:prismarine_crystals"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "0336752976A53879"
+				item: { count: 1, id: "minecraft:prismarine_shard" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0837E40D2EC23F0B"]
+			id: "0735364856BFA3DD"
+			rewards: [
+				{
+					id: "074FB658EC2CFA4B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "0A7C7D1ADBF05A67"
+					item: {
+						count: 1
+						id: "minecraft:prismarine_shard"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "088666A5D70F90BD"
+				item: { count: 1, id: "minecraft:prismarine_crystals" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0837E40D2EC23F0B"]
+			id: "0043E9C5B3744F07"
+			rewards: [
+				{
+					id: "0BA492111FE9C9A3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 2
+					id: "0CE01DFB2094FDCF"
+					item: {
+						count: 1
+						id: "minecraft:prismarine"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0B13C8207A461777"
+				item: { count: 1, id: "minecraft:nautilus_shell" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0181ECF827744099"]
+			icon: {
+				id: "alexscaves:amber"
+			}
+			id: "0EED281199673655"
+			rewards: [
+				{
+					id: "00F4B326C69A6AA3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "232E1EDA0EADC283"
+					item: {
+						count: 1
+						id: "alexscaves:amber_curiosity"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "ocean_world:amber_reef"
+				id: "01D90600BE06B899"
+				type: "biome"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0EED281199673655"]
+			icon: {
+				id: "alexscaves:sulfur"
+			}
+			id: "01E2DBC1BD5C48C7"
+			rewards: [
+				{
+					id: "0A59D06177B1151B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 4
+					id: "05D06B86C3AF9F37"
+					item: {
+						count: 1
+						id: "minecraft:prismarine_crystals"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "ocean_world:sulfur_depths"
+				id: "06D86EEEF1FDD1DB"
+				type: "biome"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0EED281199673655"]
+			icon: {
+				id: "minecraft:magma_block"
+			}
+			id: "05C7143BB41A76E3"
+			rewards: [
+				{
+					id: "06C74B311EBC5705"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 4
+					id: "0F834C65D20B470F"
+					item: {
+						count: 1
+						id: "minecraft:blaze_powder"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "ocean_world:thermal_depths"
+				id: "0E763B32E7610F35"
+				type: "biome"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["01E2DBC1BD5C48C7"]
+			icon: {
+				id: "alexscaves:scarlet_neodymium_node"
+			}
+			id: "0EE1798B223DC13D"
+			rewards: [
+				{
+					id: "0080232334374CCD"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "0893851B8760FBB7"
+					item: {
+						components: {
+							"minecraft:potion_contents": {
+								potion: "alexscaves:magnetizing"
+							}
+						}
+						count: 1
+						id: "minecraft:potion"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "ocean_world:magnetic_abyss"
+				id: "0A74AA5A46672F2F"
+				type: "biome"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["05C7143BB41A76E3"]
+			icon: {
+				id: "minecraft:bone_block"
+			}
+			id: "08F7EC91A08B6CD3"
+			rewards: [
+				{
+					id: "07F8C0E21AF44415"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 12
+					id: "0621E94AACE7351B"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "ocean_world:bone_graveyard"
+				id: "084ECFD1ADF063C7"
+				type: "biome"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0EED281199673655"]
+			icon: {
+				id: "minecraft:shroomlight"
+			}
+			id: "0F847D25E36F951B"
+			rewards: [
+				{
+					id: "0821F7C7A341F7EF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 4
+					id: "084942F552D07C0B"
+					item: {
+						count: 1
+						id: "minecraft:shroomlight"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "ocean_world:glow_grotto"
+				id: "032E8CBE79EFC167"
+				type: "biome"
+			}]
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0F847D25E36F951B"]
+			icon: {
+				id: "minecraft:amethyst_cluster"
+			}
+			id: "0D48514773D21EF5"
+			rewards: [
+				{
+					id: "0DA192C944D494AB"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 4
+					id: "01F78C76C1813E89"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "ocean_world:crystal_hollow"
+				id: "0340D8C1E9E287B1"
+				type: "biome"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0F847D25E36F951B"]
+			icon: {
+				id: "minecraft:sea_lantern"
+			}
+			id: "03F36DABDF45A4DD"
+			rewards: [
+				{
+					id: "0A3A4DD38B3C71B1"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 4
+					id: "081A31FE8432F6F9"
+					item: {
+						count: 1
+						id: "minecraft:prismarine_crystals"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "ocean_world:prismarine_vault"
+				id: "0643A6F9450227D3"
+				type: "biome"
+			}]
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0F847D25E36F951B"]
+			icon: {
+				id: "minecraft:bubble_coral"
+			}
+			id: "0639A8FB66D9B73D"
+			rewards: [
+				{
+					id: "082DBA5B001702AD"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 2
+					id: "098FC316C1806D6B"
+					item: {
+						count: 1
+						id: "minecraft:bubble_coral"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "ocean_world:coral_grotto"
+				id: "024F5726E58EC1AF"
+				type: "biome"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"0D48514773D21EF5"
+				"03F36DABDF45A4DD"
+			]
+			icon: {
+				id: "biomancy:primal_flesh"
+			}
+			id: "073B4B2AC16413EF"
+			rewards: [
+				{
+					id: "0994CEBC43996E7B"
+					type: "xp"
+					xp: 35
+				}
+				{
+					count: 2
+					id: "034250E905AD2401"
+					item: {
+						count: 1
+						id: "biomancy:flesh_bits"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "ocean_world:flesh_caverns"
+				id: "040A37F879EC549D"
+				type: "biome"
+			}]
+			x: -2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0EE1798B223DC13D"]
+			icon: {
+				id: "alexscaves:depth_glass"
+			}
+			id: "0AB826CD34B83ECB"
+			rewards: [
+				{
+					id: "0F83338CDC2ACED3"
+					type: "xp"
+					xp: 35
+				}
+				{
+					count: 2
+					id: "0DEE371742242C43"
+					item: {
+						count: 1
+						id: "alexscaves:sea_glass_shards"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "alexscaves:abyssal_chasm"
+				id: "042AC766C83546FD"
+				type: "biome"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+	]
+}

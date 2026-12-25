@@ -1,0 +1,490 @@
+{
+  "axes": {
+    "lx": {
+      "positive": {
+        "analog": {
+          "type": "MOUSE_YAW_POSITIVE",
+          "code": -1
+        },
+        "button": {
+          "type": "NONE",
+          "code": -1,
+          "modifiers": []
+        }
+      },
+      "negative": {
+        "analog": {
+          "type": "MOUSE_YAW_NEGATIVE",
+          "code": -1
+        },
+        "button": {
+          "type": "NONE",
+          "code": -1,
+          "modifiers": []
+        }
+      },
+      "sensitivity": 1.0
+    },
+    "ry": {
+      "positive": {
+        "analog": {
+          "type": "MOUSE_PITCH_POSITIVE",
+          "code": -1
+        },
+        "button": {
+          "type": "NONE",
+          "code": -1,
+          "modifiers": []
+        }
+      },
+      "negative": {
+        "analog": {
+          "type": "MOUSE_PITCH_NEGATIVE",
+          "code": -1
+        },
+        "button": {
+          "type": "NONE",
+          "code": -1,
+          "modifiers": []
+        }
+      },
+      "sensitivity": 1.0
+    },
+    "rx": {
+      "positive": {
+        "analog": {
+          "type": "NONE",
+          "code": -1
+        },
+        "button": {
+          "type": "KEYBOARD_KEY",
+          "code": 69,
+          "modifiers": []
+        }
+      },
+      "negative": {
+        "analog": {
+          "type": "NONE",
+          "code": -1
+        },
+        "button": {
+          "type": "KEYBOARD_KEY",
+          "code": 81,
+          "modifiers": []
+        }
+      },
+      "sensitivity": 1.0
+    },
+    "ly": {
+      "positive": {
+        "analog": {
+          "type": "NONE",
+          "code": -1
+        },
+        "button": {
+          "type": "KEYBOARD_KEY",
+          "code": 87,
+          "modifiers": []
+        }
+      },
+      "negative": {
+        "analog": {
+          "type": "NONE",
+          "code": -1
+        },
+        "button": {
+          "type": "KEYBOARD_KEY",
+          "code": 83,
+          "modifiers": []
+        }
+      },
+      "sensitivity": 1.0
+    }
+  },
+  "buttons": {
+    "b0": {
+      "primary": {
+        "type": "MOUSE_BUTTON",
+        "code": 0,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b1": {
+      "primary": {
+        "type": "MOUSE_BUTTON",
+        "code": 1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b2": {
+      "primary": {
+        "type": "KEYBOARD_KEY",
+        "code": 32,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b3": {
+      "primary": {
+        "type": "KEYBOARD_KEY",
+        "code": 340,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "KEYBOARD_KEY",
+        "code": 344,
+        "modifiers": []
+      }
+    },
+    "b4": {
+      "primary": {
+        "type": "KEYBOARD_KEY",
+        "code": 341,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "KEYBOARD_KEY",
+        "code": 345,
+        "modifiers": []
+      }
+    },
+    "b5": {
+      "primary": {
+        "type": "MOUSE_BUTTON",
+        "code": 2,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b6": {
+      "primary": {
+        "type": "KEYBOARD_KEY",
+        "code": 87,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b7": {
+      "primary": {
+        "type": "KEYBOARD_KEY",
+        "code": 83,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b8": {
+      "primary": {
+        "type": "KEYBOARD_KEY",
+        "code": 65,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b9": {
+      "primary": {
+        "type": "KEYBOARD_KEY",
+        "code": 68,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b10": {
+      "primary": {
+        "type": "KEYBOARD_KEY",
+        "code": 81,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b11": {
+      "primary": {
+        "type": "KEYBOARD_KEY",
+        "code": 69,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b12": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b13": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b14": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b15": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b16": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b17": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b18": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b19": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b20": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b21": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b22": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b23": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b24": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b25": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b26": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b27": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b28": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b29": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b30": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    },
+    "b31": {
+      "primary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      },
+      "secondary": {
+        "type": "NONE",
+        "code": -1,
+        "modifiers": []
+      }
+    }
+  }
+}

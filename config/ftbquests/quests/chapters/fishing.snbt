@@ -1,0 +1,762 @@
+{
+	autofocus_id: "00D8AAC2BE0BF0F7"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fishing"
+	group: "5E7A1C0000000004"
+	icon: {
+		id: "farmersdelight:iron_knife"
+	}
+	id: "05814498704808AD"
+	images: [ ]
+	order_index: 0
+	quest_links: [{
+		id: "7A11000000000001"
+		linked_quest: "01FD9EC0157A8E83"
+		x: 17.0d
+		y: 4.125d
+	}]
+	quests: [
+		{
+			id: "00EC79220ED444D3"
+			rewards: [
+				{
+					id: "0A304F1C40AD117D"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "60572BDC1EEE5A66"
+					item: {
+						count: 1
+						id: "aquaculture:worm"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "040E890856DD3E79"
+				item: { count: 1, id: "aquaculture:wooden_fillet_knife" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "00D8AAC2BE0BF0F7"
+			rewards: [
+				{
+					id: "005D33A3E1E49A35"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "599DA2FCB930F899"
+					item: {
+						count: 1
+						id: "aquaculture:bobber"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "09038CBFA0056B25"
+				item: { count: 1, id: "aquaculture:worm" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["00D8AAC2BE0BF0F7"]
+			id: "07841C10364593FD"
+			rewards: [
+				{
+					id: "034FB256F65456FD"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "5333B87D627EFB28"
+					item: {
+						count: 1
+						id: "aquaculture:iron_hook"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "02B99F8FFF7C4DEB"
+				item: { count: 1, id: "aquaculture:fishing_line" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["07841C10364593FD"]
+			id: "0CB2F7328FA45157"
+			rewards: [
+				{
+					id: "02F42F06109BED13"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "76E1503A96AC322B"
+					item: {
+						count: 1
+						id: "aquaculture:fishing_line"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "08D6759DCE617251"
+				item: { count: 1, id: "aquaculture:bobber" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["07841C10364593FD"]
+			id: "09890A8B26A01957"
+			rewards: [
+				{
+					id: "000A62F9EB4F7803"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "476B93AD963BA05E"
+					item: {
+						count: 1
+						id: "aquaculture:iron_fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "01DF366D8B3EB5E5"
+				item: { count: 1, id: "aquaculture:iron_hook" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"09890A8B26A01957"
+				"0CB2F7328FA45157"
+			]
+			id: "0D9AE1DEA653A215"
+			rewards: [
+				{
+					id: "06FD2A5270746B3D"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "272EA97325F80FA6"
+					item: {
+						count: 1
+						id: "aquaculture:gold_fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00230DAB2DB22523"
+				item: { count: 1, id: "aquaculture:iron_fishing_rod" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["0D9AE1DEA653A215"]
+			id: "0B595B6F0472B7CD"
+			rewards: [
+				{
+					id: "012EA1CB2595A337"
+					type: "xp"
+					xp: 85
+				}
+				{
+					id: "622E90885BE39039"
+					item: {
+						count: 1
+						id: "aquaculture:diamond_fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0B7C514D08CF5B93"
+				item: { count: 1, id: "aquaculture:gold_fishing_rod" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.625d
+		}
+		{
+			dependencies: ["0B595B6F0472B7CD"]
+			id: "0789EC81CA7FC937"
+			rewards: [
+				{
+					id: "0B58039C2B486005"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "3168C32BBD93311E"
+					item: {
+						count: 1
+						id: "aquaculture:neptunium_fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0B07629D20249327"
+				item: { count: 1, id: "aquaculture:diamond_fishing_rod" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.625d
+		}
+		{
+			dependencies: ["0789EC81CA7FC937"]
+			id: "0CD59377228E9E9B"
+			rewards: [
+				{
+					id: "0CE5BED8801434B3"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "7E6162464B1538A0"
+					item: {
+						count: 1
+						id: "aquaculture:gold_fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "091014D4E7F4207D"
+				item: { count: 1, id: "aquaculture:neptunium_ingot" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.625d
+		}
+		{
+			dependencies: ["0CD59377228E9E9B"]
+			id: "0936A8407D067589"
+			rewards: [
+				{
+					id: "0E4659C058FEBEC7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0B959167C6CB2819"
+					item: {
+						count: 1
+						id: "aquaculture:wooden_fillet_knife"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0A0BCB39430D403D"
+				item: { count: 1, id: "aquaculture:neptunium_fishing_rod" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 7.125d
+		}
+		{
+			dependencies: [
+				"0D9AE1DEA653A215"
+				"00EC79220ED444D3"
+			]
+			id: "0E404FF6EC9B9D73"
+			rewards: [
+				{
+					id: "05BAD8448E247CD3"
+					type: "xp"
+					xp: 85
+				}
+				{
+					id: "35B6C81B8E7B7D4D"
+					item: {
+						count: 1
+						id: "aquaculture:fish_fillet_cooked"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "0C71AA533F6F0FED"
+				item: { count: 1, id: "aquaculture:fish_fillet_raw" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.125d
+		}
+		{
+			dependencies: ["0E404FF6EC9B9D73"]
+			id: "0E22BCA7E3F466E3"
+			rewards: [
+				{
+					id: "0D03267B4DA359E3"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "493D8A9CF59C5814"
+					item: {
+						count: 1
+						id: "aquaculture:fish_fillet_raw"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "0BA98A8291466493"
+				item: { count: 1, id: "aquaculture:fish_fillet_cooked" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.125d
+		}
+		{
+			dependencies: ["0D9AE1DEA653A215"]
+			id: "05764FCC7037C4E9"
+			rewards: [
+				{
+					id: "06C0A681A7C2B2A7"
+					type: "xp"
+					xp: 85
+				}
+				{
+					id: "063600000ECBF5C5"
+					item: {
+						count: 1
+						id: "aquaculture:worm"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0CC20EEE9DC859D7"
+				item: { count: 1, id: "aquaculture:message_in_a_bottle" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.125d
+		}
+		{
+			dependencies: ["0E22BCA7E3F466E3"]
+			id: "01B8FF73E271EC17"
+			rewards: [
+				{
+					id: "095109821E934431"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "0542358A51081BDA"
+					item: {
+						count: 1
+						id: "aquaculture:wooden_fillet_knife"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0AB69DE55CCEEC6B"
+				item: { count: 1, id: "farmersdelight:cooking_pot" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.125d
+		}
+		{
+			dependencies: ["00EC79220ED444D3"]
+			id: "03CF99BB2D490BA5"
+			rewards: [
+				{
+					id: "0B9DF7AE4F9B8FCD"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "09C9A58770AD0FE7"
+					item: {
+						count: 1
+						id: "aquaculture:iron_hook"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0CA353F872C286B1"
+				item: { count: 1, id: "farmersdelight:cutting_board" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01B8FF73E271EC17"]
+			id: "08D0DD76C71B7AB3"
+			rewards: [
+				{
+					id: "0DE52DC7EBA7B005"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0C880A9403D590F5"
+					item: {
+						count: 1
+						id: "aquaculture:fishing_line"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0CDDD6F5DDDDDD5F"
+				item: { count: 1, id: "farmersdelight:skillet" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 1.125d
+		}
+		{
+			dependencies: ["01B8FF73E271EC17"]
+			id: "08BD8D299B49D1C3"
+			rewards: [
+				{
+					id: "09C9AA9D4B76FEA3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0274528969119FBD"
+					item: {
+						count: 1
+						id: "aquaculture:bobber"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0EC55A7BF707A2BD"
+				item: { count: 1, id: "farmersdelight:stove" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 2.625d
+		}
+		{
+			dependencies: ["03CF99BB2D490BA5"]
+			id: "0AF4459D7439B0E9"
+			rewards: [
+				{
+					id: "04F1FF32299C46AF"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0C08E03627F5F741"
+					item: {
+						count: 1
+						id: "aquaculture:iron_hook"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "03B5625A0CA9B2B3"
+				item: { count: 1, id: "farmersdelight:bamboo_basket" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01B8FF73E271EC17"]
+			id: "0F0BD71A8A99E511"
+			rewards: [
+				{
+					id: "0F7DDD4DA9D39791"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "00750E2C4AB1F0EB"
+					item: {
+						count: 1
+						id: "aquaculture:worm"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "033B95162BCCBC8F"
+				item: { count: 1, id: "crabbersdelight:crab_trap" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 4.125d
+		}
+		{
+			dependencies: ["0F0BD71A8A99E511"]
+			id: "03A9AB1130DB0677"
+			rewards: [
+				{
+					id: "0BF727DFC2EDB9F5"
+					type: "xp"
+					xp: 105
+				}
+				{
+					id: "06FCDFE42B03B2E4"
+					item: {
+						count: 1
+						id: "aquaculture:bobber"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "0D935CA7A6924BCB"
+				item: { count: 1, id: "crabbersdelight:cooked_crab" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.125d
+		}
+		{
+			dependencies: ["03A9AB1130DB0677"]
+			id: "0B3D2D45777A396B"
+			rewards: [
+				{
+					id: "03C878D9A7649035"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "08AC5B06619B57E3"
+					item: {
+						count: 1
+						id: "aquaculture:iron_fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "0035785E00E1D94F"
+				item: { count: 1, id: "crabbersdelight:pearl" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 4.125d
+		}
+		{
+			dependencies: ["01B8FF73E271EC17"]
+			id: "0DD3AA0BE13B380F"
+			rewards: [
+				{
+					id: "08BDAB7C6591AB33"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1815A723775A4296"
+					item: {
+						count: 1
+						id: "aquaculture:fishing_line"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "04B5DA4B46C149B7"
+				item: { count: 1, id: "alcohol_industry:fermentation_barrel" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 5.625d
+		}
+		{
+			dependencies: ["0DD3AA0BE13B380F"]
+			id: "096FE7AE0CC3C251"
+			rewards: [
+				{
+					id: "08ACBAA9A513D4C7"
+					type: "xp"
+					xp: 105
+				}
+				{
+					id: "54F5D37CFE5314B2"
+					item: {
+						count: 1
+						id: "aquaculture:iron_fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0D3649D2DA0A6181"
+				item: { count: 1, id: "alcohol_industry:juice_press" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 5.625d
+		}
+		{
+			dependencies: ["096FE7AE0CC3C251"]
+			id: "039408A390C09FF3"
+			rewards: [
+				{
+					id: "051A424FA80CAA91"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "60B6D99731F332FA"
+					item: {
+						count: 1
+						id: "aquaculture:neptunium_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0AB740CFE891CCC9"
+				item: { count: 1, id: "alcohol_industry:alcohol_boiler" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 5.625d
+		}
+		{
+			dependencies: ["039408A390C09FF3"]
+			id: "0FC58C02F4AC9729"
+			rewards: [
+				{
+					id: "067B18A4AD5C658F"
+					type: "xp"
+					xp: 115
+				}
+				{
+					id: "0323266BB552DD61"
+					item: {
+						count: 1
+						id: "aquaculture:gold_fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0B310F5E8E4394AB"
+				item: { count: 1, id: "alcohol_industry:vodka" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 5.625d
+		}
+		{
+			dependencies: ["039408A390C09FF3"]
+			id: "01FA4BBEE0F8CA07"
+			rewards: [
+				{
+					id: "07C115113859CA55"
+					type: "xp"
+					xp: 115
+				}
+				{
+					id: "0846054BB17228A5"
+					item: {
+						count: 1
+						id: "aquaculture:diamond_fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0C6955B585C044D3"
+				item: { count: 1, id: "alcohol_industry:rum" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 7.125d
+		}
+		{
+			dependencies: ["0DD3AA0BE13B380F"]
+			id: "0A55258A73410839"
+			rewards: [
+				{
+					id: "0A5C269F146B83D7"
+					type: "xp"
+					xp: 105
+				}
+				{
+					id: "0353ED1943722B8B"
+					item: {
+						count: 1
+						id: "aquaculture:neptunium_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0F51150D5F92143F"
+				item: { count: 1, id: "alcohol_industry:beer" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 7.125d
+		}
+		{
+			dependencies: ["096FE7AE0CC3C251"]
+			id: "0543A93B3B66DE95"
+			rewards: [
+				{
+					id: "05520EF00EDE2E93"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "0E02585202293F31"
+					item: {
+						count: 1
+						id: "aquaculture:neptunium_fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "091A82F703073EC1"
+				item: { count: 1, id: "alcohol_industry:cider" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 7.125d
+		}
+	]
+}

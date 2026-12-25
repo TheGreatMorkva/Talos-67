@@ -1,0 +1,54 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "GregoryDeJoJoRef",
+      "uniqueId": "c6f50d84-9c61-3e82-9be2-86c53f6f92cb"
+    },
+    "time": 1797713851511,
+    "type": "Profiler",
+    "data": {
+      "type": "file",
+      "value": "D:\\all\\my\\programs\\games\\MultiMC\\instances\\Talos 67\\.minecraft\\config\\spark\\profile-2026-12-19_23.57.30.sparkprofile"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "GregoryDeJoJoRef",
+      "uniqueId": "c6f50d84-9c61-3e82-9be2-86c53f6f92cb"
+    },
+    "time": 1797713248517,
+    "type": "Profiler",
+    "data": {
+      "type": "file",
+      "value": "D:\\all\\my\\programs\\games\\MultiMC\\instances\\Talos 67\\.minecraft\\config\\spark\\profile-2026-12-19_23.47.28.sparkprofile"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "GregoryDeJoJoRef",
+      "uniqueId": "c6f50d84-9c61-3e82-9be2-86c53f6f92cb"
+    },
+    "time": 1797710422172,
+    "type": "Profiler",
+    "data": {
+      "type": "file",
+      "value": "D:\\all\\my\\programs\\games\\MultiMC\\instances\\Talos 67\\.minecraft\\config\\spark\\profile-2026-12-19_23.00.22.sparkprofile"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "GregoryDeJoJoRef",
+      "uniqueId": "c6f50d84-9c61-3e82-9be2-86c53f6f92cb"
+    },
+    "time": 1797709717911,
+    "type": "Profiler",
+    "data": {
+      "type": "file",
+      "value": "D:\\all\\my\\programs\\games\\MultiMC\\instances\\Talos 67\\.minecraft\\config\\spark\\profile-2026-12-19_22.48.37.sparkprofile"
+    }
+  }
+]
