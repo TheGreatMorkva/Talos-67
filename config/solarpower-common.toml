@@ -1,0 +1,84 @@
+#Changes apply to newly placed blocks and after a restart. Machines that are already placed keep the buffer they were created with.
+[energy_network]
+	#Maximum length of a wire in blocks
+	# Default: 32
+	# Range: 8 ~ 128
+	wireRange = 32
+	#Wires per Power Pole and Wire Connector
+	# Default: 6
+	# Range: 1 ~ 12
+	poleMaxLinks = 6
+	#Energy a Power Pole or Wire Connector can store (FE)
+	# Default: 40000
+	# Range: 1000 ~ 100000000
+	poleCapacity = 40000
+	#Energy a Power Pole or Wire Connector moves per tick (FE)
+	# Default: 16000
+	# Range: 100 ~ 100000000
+	poleTransfer = 16000
+	#Energy an Energy Cable or Switch can store (FE)
+	# Default: 16000
+	# Range: 1000 ~ 100000000
+	cableCapacity = 16000
+	#Energy an Energy Cable or Switch moves per tick (FE)
+	# Default: 16000
+	# Range: 100 ~ 100000000
+	cableTransfer = 16000
+	#Capacity of the Battery (FE)
+	# Default: 400000
+	# Range: 1000 ~ 2000000000
+	batteryCapacity = 400000
+	#Energy the Battery moves per tick (FE)
+	# Default: 4000
+	# Range: 10 ~ 100000000
+	batteryTransfer = 4000
+	#Capacity of the Large Battery (FE)
+	# Default: 4000000
+	# Range: 1000 ~ 2000000000
+	largeBatteryCapacity = 4000000
+	#Energy the Large Battery moves per tick (FE)
+	# Default: 16000
+	# Range: 10 ~ 100000000
+	largeBatteryTransfer = 16000
+	#Energy a Lightning Collector gets from one strike (FE)
+	# Default: 500000
+	# Range: 1000 ~ 2000000000
+	lightningStrike = 500000
+	#Range in which a Lightning Collector attracts lightning (blocks)
+	# Default: 64
+	# Range: 8 ~ 256
+	lightningRange = 64
+
+[machines]
+	#Buffer of the Dynamo (FE)
+	# Default: 4000
+	# Range: 100 ~ 100000000
+	dynamoBuffer = 4000
+	#Energy per tick the Dynamo makes for every RPM (FE)
+	# Default: 1.0
+	# Range: 0.01 ~ 1000.0
+	dynamoEnergyPerRpm = 1.0
+	#Buffer of the Advanced Dynamo (FE)
+	# Default: 16000
+	# Range: 100 ~ 100000000
+	advancedDynamoBuffer = 16000
+	#Energy per tick the Advanced Dynamo makes for every RPM (FE)
+	# Default: 3.0
+	# Range: 0.01 ~ 1000.0
+	advancedDynamoEnergyPerRpm = 3.0
+	#Energy the Electric Motor uses per tick at full speed (FE)
+	# Default: 160
+	# Range: 1 ~ 1000000
+	motorEnergyPerTick = 160
+	#Buffer of the Electric Motor (FE)
+	# Default: 4000
+	# Range: 100 ~ 100000000
+	motorBuffer = 4000
+	#Energy the Advanced Electric Motor uses per tick at full speed (FE)
+	# Default: 280
+	# Range: 1 ~ 1000000
+	advancedMotorEnergyPerTick = 280
+	#Buffer of the Advanced Electric Motor (FE)
+	# Default: 16000
+	# Range: 100 ~ 100000000
+	advancedMotorBuffer = 16000

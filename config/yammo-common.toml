@@ -1,0 +1,18 @@
+#Defer DFU until needed. Structurize requires Minecraft to build DFU at startup. Requires restart.
+lazyDFU = true
+#Move supported in-memory nested jars to disk. Requires restart.
+offloadJars = true
+#Share identical ZIP central directories. Requires restart.
+deduplicateZipIndexes = true
+#Cache older structure conversions when lazyDFU is enabled, including with Structurize.
+autoStructureUpgrade = true
+#Offload scan compression and disk writes. World access stays on the server thread.
+asyncStructureUpgrade = false
+#Show structure scan progress in singleplayer.
+displayStructureUpgradeMessage = true
+#Master switch for optional Curios and Iron's Spells optimizations.
+fixMemoryIssues = true
+optimizeCuriosLookup = true
+optimizeInvisibilityRing = true
+#Namespaces to omit from function tags and scheduled function callbacks. Empty keeps everything.
+removeFunctionDatapacks = []

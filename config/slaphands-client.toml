@@ -1,0 +1,12 @@
+hands = true
+# Default: 1.0
+# Range: 0.5 ~ 2.0
+handScale = 1.0
+styleMeter = true
+hitEffects = true
+cameraShake = true
+memeFaces = true
+inventoryHand = true
+sounds = true
+#Заряженный шлепок отправляет моба в полёт (только в одиночной игре)
+singleplayerLaunch = true
